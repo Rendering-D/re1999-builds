@@ -1,0 +1,5 @@
+# 本地临时测试页与日志，不进仓库
+__*test*.html
+*.log
+.DS_Store
+Thumbs.db

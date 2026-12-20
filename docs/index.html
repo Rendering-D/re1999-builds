@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>重返未来：1999 · 构筑库</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark">R1999</span>
+        <div class="brand-text">
+          <h1 id="site-title">重返未来：1999 · 构筑库</h1>
+          <p id="site-sub" class="brand-sub">角色属性 / 推荐配队 / 推荐心相</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btn-back" class="btn btn-ghost hidden" title="返回角色列表">← 返回</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 列表视图 -->
+    <section id="view-list" class="view">
+      <div class="toolbar" id="toolbar"></div>
+      <div id="char-grid" class="char-grid"></div>
+      <div id="empty-hint" class="empty-hint hidden">
+        <p>还没有角色数据。</p>
+      </div>
+    </section>
+
+    <!-- 详情视图 -->
+    <section id="view-detail" class="view hidden"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>数据在 <code>data.js</code> · 克制关系 / 星级 / 角色定位均来自 <code>meta</code></p>
+  </footer>
+
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

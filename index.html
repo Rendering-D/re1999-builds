@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>重返未来：1999 · 构筑库</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark">R1999</span>
+        <div class="brand-text">
+          <h1 id="site-title">重返未来：1999 · 构筑库</h1>
+          <p id="site-sub" class="brand-sub">角色属性 / 推荐配队 / 推荐心相</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <!-- build:editor-only:start -->
+        <button id="btn-edit" class="btn btn-ghost" title="在页面里改数据并导出">编辑数据</button>
+        <!-- build:editor-only:end -->
+        <button id="btn-back" class="btn btn-ghost hidden" title="返回角色列表">← 返回</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 列表视图 -->
+    <section id="view-list" class="view">
+      <div class="toolbar" id="toolbar"></div>
+      <div id="char-grid" class="char-grid"></div>
+      <div id="empty-hint" class="empty-hint hidden">
+        <p>还没有角色数据。</p>
+      </div>
+    </section>
+
+    <!-- 详情视图 -->
+    <section id="view-detail" class="view hidden"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>数据在 <code>data.js</code> · 克制关系 / 星级 / 角色定位均来自 <code>meta</code></p>
+  </footer>
+
+  <!-- build:editor-only:start -->
+  <!-- 编辑数据模态框 -->
+  <div id="editor-mask" class="mask hidden">
+    <div class="editor">
+      <div class="editor-head">
+        <h2>编辑数据</h2>
+        <button id="editor-close" class="btn btn-ghost">×</button>
+      </div>
+      <p class="editor-tip">下面是可以直接改的 JSON（其实就是 <code>data.js</code> 里的对象）。改完点「应用」实时预览，满意后「导出 data.js」下载覆盖。</p>
+      <textarea id="editor-json" class="editor-json" spellcheck="false"></textarea>
+      <div class="editor-error hidden" id="editor-error"></div>
+      <div class="editor-actions">
+        <button id="editor-apply" class="btn btn-primary">应用预览</button>
+        <button id="editor-export" class="btn btn-primary">导出 data.js</button>
+        <button id="editor-import" class="btn btn-ghost">导入 JSON 文件</button>
+        <input type="file" id="editor-file" accept=".json,.js" class="hidden" />
+        <button id="editor-cancel" class="btn btn-ghost">取消</button>
+      </div>
+    </div>
+  </div>
+  <!-- build:editor-only:end -->
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
